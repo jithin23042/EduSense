@@ -1,0 +1,52 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node
+frontend/node_modules/
+
+# Build
+frontend/dist/
+backend/build/
+
+# Firebase
+.firebase/
+.firebaserc
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials - CRITICAL
+service-account.json
+*.pem
+*.key
+
+# Large files - don't upload
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+
+# Temp
+temp/
+tmp/
